@@ -1,0 +1,11 @@
+/* süre seçme paneli (siyah ekrana basılı tutunca) */
+.sure-panel { position: fixed; inset: 0; z-index: 20; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; }
+.sure-panel[hidden] { display: none; }
+.sure-kutu { width: min(88%, 340px); background: #1c1c22; color: #fff; border-radius: 18px; padding: 18px; font-family: -apple-system, Roboto, Arial, sans-serif; }
+.sure-kutu b { display: block; font-size: 17px; } .sure-kutu small { display: block; color: #9a9aa6; font-size: 13px; margin: 4px 0 14px; }
+.sure-liste { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.sure-liste button { border: 0; border-radius: 10px; padding: 12px 0; background: #2e2e38; color: #fff; font-size: 15px; font-weight: 600; }
+.sure-liste button.secili { background: #6b5bd2; }
+.siyah { position: absolute; inset: 0; background: #000; z-index: 9; transition: opacity .4s ease; -webkit-touch-callout: none; }
+.siyah.acik { opacity: 0; pointer-events: none; }
+html, body { overscroll-behavior: none; touch-action: manipulation; }

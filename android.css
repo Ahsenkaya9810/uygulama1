@@ -1,0 +1,35 @@
+/* ANDROID (Samsung One UI tarzı) kilit ekranı — saat ve tarih yok */
+@font-face { font-family: "Yedek"; font-weight: 400; src: url("inter-400-ext.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Yedek"; font-weight: 400; src: url("inter-400.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "Yedek"; font-weight: 600; src: url("inter-600-ext.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Yedek"; font-weight: 600; src: url("inter-600.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; background: #000; overflow: hidden; }
+body { font-family: "SamsungOne", Roboto, "Yedek", Arial, sans-serif; color: #fff; user-select: none; -webkit-user-select: none; -webkit-font-smoothing: antialiased; }
+.ekran { position: relative; width: 100%; height: 100vh; height: 100dvh; overflow: hidden; }
+.duvar { position: absolute; inset: 0; background: #181921 url("duvar-android.jpg") center/cover no-repeat; }
+
+.durum { position: absolute; top: calc(12px + env(safe-area-inset-top)); right: 22px; display: flex; align-items: center; gap: 4px; z-index: 2; color: #fff; }
+.durum svg { width: 15px; height: 15px; fill: #fff; }
+.yuzde { font-size: 13.5px; margin-left: 3px; letter-spacing: .1px; }
+.pil { width: 8px; height: 14px; border-radius: 2px; border: 1.3px solid #fff; position: relative; display: block; padding: 1px; }
+.pil::before { content: ""; position: absolute; top: -3px; left: 1.5px; width: 3px; height: 2px; background: #fff; border-radius: 1px 1px 0 0; }
+.pil b { position: absolute; left: 1px; right: 1px; bottom: 1px; height: 76%; background: #fff; border-radius: 1px; }
+
+/* bildirim kartı (One UI, ayrıntılı görünüm) — saatin olacağı yerin altında */
+.bildirim { position: absolute; top: clamp(150px, 25vh, 250px); left: 14px; right: 14px; z-index: 2;
+  background: rgba(250,250,252,.9); color: #111; border-radius: 26px; padding: 15px 18px 17px;
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  opacity: 0; transform: translateY(14px) scale(.98); transition: opacity .3s ease, transform .4s cubic-bezier(.2,.85,.25,1); }
+.bildirim.var { opacity: 1; transform: none; }
+.b-ust { display: flex; align-items: center; gap: 7px; font-size: 13px; color: #555; }
+.b-ust img { width: 22px; height: 22px; border-radius: 7px; }
+.b-ust #uyg { color: #222; }
+.nokta { margin: 0 1px; }
+.b-baslik { font-size: 16px; font-weight: 600; margin-top: 10px; color: #111; }
+.b-metin { font-size: 15px; line-height: 1.4; color: #333; margin-top: 2px; }
+
+.kaydir { position: absolute; bottom: calc(118px + env(safe-area-inset-bottom)); width: 100%; text-align: center; font-size: 15px; color: rgba(255,255,255,.92); z-index: 2; }
+.alt { position: absolute; bottom: calc(40px + env(safe-area-inset-bottom)); left: 32px; right: 32px; display: flex; justify-content: space-between; z-index: 2; }
+.ks { width: 44px; height: 44px; display: grid; place-items: center; }
+.ks svg { width: 30px; height: 30px; fill: rgba(255,255,255,.9); }

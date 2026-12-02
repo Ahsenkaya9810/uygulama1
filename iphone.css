@@ -1,0 +1,45 @@
+/* iPHONE 13 (iOS 17/18) kilit ekranı — saat ve tarih yok */
+/* iPhone'da sistem yazı tipi (SF) kullanılır; başka cihazlarda yedek olarak Inter (açık lisanslı) */
+@font-face { font-family: "Yedek"; font-weight: 400; src: url("inter-400-ext.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Yedek"; font-weight: 400; src: url("inter-400.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "Yedek"; font-weight: 600; src: url("inter-600-ext.woff2") format("woff2"); unicode-range: U+0100-024F; }
+@font-face { font-family: "Yedek"; font-weight: 600; src: url("inter-600.woff2") format("woff2"); unicode-range: U+0000-00FF, U+2000-206F; }
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; background: #000; overflow: hidden; }
+body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Yedek", "Helvetica Neue", Arial, sans-serif; color: #fff;
+  user-select: none; -webkit-user-select: none; -webkit-font-smoothing: antialiased; }
+.ekran { position: relative; width: 100%; height: 100vh; height: 100dvh; overflow: hidden; }
+.duvar { position: absolute; inset: 0; background: #131622 url("duvar-iphone.jpg") center/cover no-repeat; }
+.golge { position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,.10), transparent 25%, transparent 70%, rgba(0,0,0,.18)); }
+/* kilit simgesi: çentiğin hemen altında, ortada */
+.kilit { position: absolute; top: calc(env(safe-area-inset-top, 47px) + 10px); width: 100%; text-align: center; z-index: 2; }
+.kilit svg { width: 17px; height: 17px; fill: #fff; }
+/* bildirim: alt kısımda, buzlu cam (iOS açık görünüm) */
+.bildirim { position: absolute; left: 8px; right: 8px; bottom: calc(env(safe-area-inset-bottom, 34px) + 112px); z-index: 2;
+  display: flex; gap: 10px; align-items: flex-start; padding: 12px 13px 13px 12px; border-radius: 20px;
+  background: rgba(242, 242, 247, .72); color: #000;
+  backdrop-filter: blur(30px) saturate(1.8); -webkit-backdrop-filter: blur(30px) saturate(1.8);
+  opacity: 0; transform: translateY(46px) scale(.94); transform-origin: 50% 100%;
+  transition: opacity .28s ease, transform .55s cubic-bezier(.18,1.12,.4,1); }
+.bildirim.var { opacity: 1; transform: none; }
+.ikon { width: 38px; height: 38px; border-radius: 9px; flex: none; margin-top: 1px; }
+.icerik { flex: 1; min-width: 0; }
+.ust { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.ust b { font-size: 15px; font-weight: 600; letter-spacing: -.2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ust span { font-size: 13px; color: rgba(60,60,67,.6); flex: none; }
+.metin { font-size: 15px; line-height: 1.27; letter-spacing: -.2px; margin-top: 1px; color: #000; }
+/* alt köşeler: el feneri + kamera */
+.alt { position: absolute; bottom: calc(env(safe-area-inset-bottom, 34px) + 16px); left: 46px; right: 46px; display: flex; justify-content: space-between; z-index: 2; }
+.ks { width: 50px; height: 50px; border-radius: 50%; background: rgba(40,40,48,.42);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); display: grid; place-items: center; }
+.ks svg { width: 22px; height: 22px; fill: #fff; }
+.cubuk { position: absolute; bottom: 8px; left: 50%; transform: translateX(-50%); width: 134px; height: 5px; border-radius: 3px; background: #fff; z-index: 2; }
+
+/* üst çubuk (sadece videoda / tarayıcı dışı gösterim için; iPhone ana ekrandan açılınca gerçek çubuğu kendisi çizer) */
+.durum-ios { position: absolute; top: 16px; right: 26px; display: none; gap: 6px; align-items: center; z-index: 2; }
+.durum-ios svg { height: 12px; fill: #fff; }
+.durum-ios .pil { width: 25px; height: 12px; border: 1px solid rgba(255,255,255,.5); border-radius: 4px; padding: 1.5px; position: relative; display: block; }
+.durum-ios .pil::after { content: ""; position: absolute; right: -3.5px; top: 3.5px; width: 2px; height: 4px; background: rgba(255,255,255,.5); border-radius: 0 1px 1px 0; }
+.durum-ios .pil b { display: block; width: 78%; height: 100%; background: #fff; border-radius: 2px; }
+.video .durum-ios { display: flex; }
+.video .kilit { top: 52px; }

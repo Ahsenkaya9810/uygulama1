@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="android.webmanifest">
+<link rel="stylesheet" href="ortak.css"><link rel="stylesheet" href="android.css">
+<title>Gökmira</title>
+</head>
+<body>
+<main class="ekran" id="ekran">
+  <div class="duvar"></div>
+  <section class="bildirim" id="bildirim">
+    <div class="b-ust"><img src="ikon-192.png" alt=""><span id="uyg"></span><span class="nokta">·</span><span id="zaman"></span></div>
+    <div class="b-baslik" id="baslik"></div>
+    <div class="b-metin" id="mesaj"></div>
+  </section>
+  <div class="kaydir">Açmak için kaydırın</div>
+  <div class="alt">
+    <span class="ks"><svg viewBox="0 0 24 24"><path d="M6.6 3.2h2.6c.5 0 .9.3 1 .8l.8 3.4c.1.4-.1.9-.5 1.1l-1.7 1c.9 2 2.4 3.6 4.5 4.6l1-1.7c.2-.4.7-.6 1.1-.5l3.4.8c.5.1.8.5.8 1v2.6c0 .9-.7 1.6-1.6 1.6C10.4 19.9 4.1 13.6 5 4.8c.1-.9.8-1.6 1.6-1.6z"/></svg></span>
+    <span class="ks"><svg viewBox="0 0 24 24"><path d="M9 4.5h6l1.3 2H19a2.5 2.5 0 0 1 2.5 2.5v8.5A2.5 2.5 0 0 1 19 20H5a2.5 2.5 0 0 1-2.5-2.5V9A2.5 2.5 0 0 1 5 6.5h2.7zm3 4.4a4.3 4.3 0 1 0 0 8.6 4.3 4.3 0 0 0 0-8.6zm0 1.8a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5z"/></svg></span>
+  </div>
+  <div class="siyah" id="siyah"></div>
+  <div class="sure-panel" id="sure-panel" hidden><div class="sure-kutu"><b>Bildirim ne zaman gelsin?</b><small>Dokunduktan sonra ekran bu süre kadar kapalı kalır.</small><div class="sure-liste"><button data-sn="0">Hemen</button><button data-sn="3">3 sn</button><button data-sn="5">5 sn</button><button data-sn="10">10 sn</button><button data-sn="20">20 sn</button><button data-sn="30">30 sn</button><button data-sn="60">60 sn</button></div></div></div>
+</main>
+<script src="veri.js"></script><script src="kilit.js"></script>
+</body>
+</html>

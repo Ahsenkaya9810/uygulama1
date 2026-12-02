@@ -1,0 +1,26 @@
+GÖKMİRA KİLİT EKRANI — Android + iPhone 13 (saat ve tarih yok)
+
+SAYFALAR:  android.html  ·  iphone.html  (index.html ikisini listeler, çekimde kullanılmaz)
+
+KURULUM (bir kez, https adresinden)
+- iPhone 13: Safari ile iphone.html'i açın > Paylaş ⬆ > "Ana Ekrana Ekle" > ana ekrandaki Gökmira ikonundan açın.
+- Android: Chrome ile android.html'i açın > ⋮ > "Ana ekrana ekle" / "Uygulamayı yükle" > ikondan açın.
+
+EN KOLAY YOL
+- index.html'i açın > telefonu (iPhone 13 / Android) ve süreyi (Hemen, 3, 5, 10, 20, 30, 60 sn) seçin > "Aç".
+
+ÇEKİMDE
+- Ekran siyah açılır (telefon kapalı gibi).
+- Siyah ekrana DOKUN  → seçili süre kadar siyah kalır, sonra ekran yanar ve bildirim gelir (ses + titreşim).
+- Siyah ekrana BASILI TUT (1 sn) → SÜRE paneli: Hemen / 3 / 5 / 10 / 20 / 30 / 60 sn. Seçim telefonda hatırlanır.
+- Açık ekrana İKİ KEZ DOKUN → başa döner (siyah).
+- Süreyi adresle de verebilirsiniz: iphone.html?sure=10
+
+IPHONE NOTU
+- iPhone, ana ekrandan açılan sayfalarda en üstteki küçük durum çubuğunu (saat/pil) kendisi gösterir; bu kapatılamaz.
+  Kadrajda görünmemesi için üst kenar dışarıda kalacak şekilde çekin ya da kurguda kapatın.
+- iPhone titreşimi desteklemez. Ses, telefon sessizde değilse çalar.
+
+DÜZENLEME
+- Yazılar, varsayılan süre: veri.js     Görünüm: android.css / iphone.css     Çalışma: kilit.js
+- Duvar kağıdı: Android duvar-android.jpg · iPhone duvar-iphone.jpg (özgün, telifsiz)    İkon: ikon-192.png (iPhone için apple-touch-icon.png)
